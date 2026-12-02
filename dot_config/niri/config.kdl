@@ -392,6 +392,14 @@ window-rule {
     clip-to-geometry true
 }
 
+window-rule {
+    match app-id="bh2.ews"
+    match app-id="BH2.exe"
+    open-floating true
+    default-column-width { fixed 640; }
+    default-window-height { fixed 480; }
+}
+
 binds {
     // Keys consist of modifiers separated by + signs, followed by an XKB key name
     // in the end. To find an XKB name for a particular key, you may use a program
