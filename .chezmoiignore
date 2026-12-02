@@ -24,6 +24,9 @@ Documents/**
 README.md
 .gitignore
 chezmoid.dev.toml
+CLAUDE.md
+AGENTS.md
+GEMINI.md
 
 .vscode/**
 .idea/**
